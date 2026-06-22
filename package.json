@@ -1,0 +1,22 @@
+{
+  "name": "idea-slack-app",
+  "version": "1.0.0",
+  "description": "Slack app for submitting ideas to Canny from the FutureFit AI workspace",
+  "main": "api/slack/events.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.40.0",
+    "@slack/bolt": "^3.21.1",
+    "axios": "^1.7.9"
+  },
+  "devDependencies": {
+    "csv-parse": "^6.2.1",
+    "vercel": "^39.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

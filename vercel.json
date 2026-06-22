@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "functions": {
+    "api/slack/events.js": {
+      "maxDuration": 10
+    },
+    "api/clarify/poll.js": {
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/slack/events",
+      "destination": "/api/slack/events"
+    }
+  ],
+  "crons": [
+    { "path": "/api/clarify/poll", "schedule": "0 0 * * *" },
+    { "path": "/api/clarify/poll", "schedule": "0 12 * * *" }
+  ]
+}
